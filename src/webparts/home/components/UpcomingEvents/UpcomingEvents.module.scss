@@ -90,9 +90,17 @@
   color: #8A8D93;
 }
 
+.previousMonth svg {
+  scale: 0.8;
+}
+
 .nextMonth {
   background: tokens.$color-brand-purple;
   color: tokens.$color-crisp-white;
+}
+
+.nextMonth svg {
+  scale: 0.8;
 }
 
 .daySelector {
