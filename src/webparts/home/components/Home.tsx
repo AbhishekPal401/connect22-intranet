@@ -25,7 +25,6 @@ import UpcomingEvents from './UpcomingEvents/UpcomingEvents';
 import RecentActions from './RecentActions/RecentActions';
 import SpotlightCard from './SpotlightCard/SpotlightCard';
 import SubmitStoryModal from './SubmitStoryModal/SubmitStoryModal';
-import Footer from './Footer/Footer';
 
 const homepageNavigation: IHomepageNavigation = navigationData as IHomepageNavigation;
 const homepageWidgets: IHomepageWidgets = widgetsData as IHomepageWidgets;
@@ -75,7 +74,6 @@ export default class Home extends React.Component<IHomeProps, IHomeState> {
             <RecentActions actions={recentActions} onSubmitStory={this._openStoryModal} />
             <SpotlightCard spotlight={spotlight} />
           </div>
-          <Footer year={2026} />
         </main>
         <SubmitStoryModal
           isOpen={this.state.isSubmitStoryOpen}

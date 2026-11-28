@@ -132,3 +132,7 @@ export interface INotifications {
   title: string;
   items: INotification[];
 }
+
+export interface IFooterProps {
+  year: number;
+}

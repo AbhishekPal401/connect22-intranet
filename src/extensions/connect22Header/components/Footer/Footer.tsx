@@ -1,10 +1,7 @@
 import * as React from 'react';
 import { assetMap } from '../../../../assets/assetMap';
+import type { IFooterProps } from '../../../../models/IHomepageModels';
 import styles from './Footer.module.scss';
-
-export interface IFooterProps {
-  year: number;
-}
 
 export default function Footer(props: IFooterProps): React.ReactElement {
   return (

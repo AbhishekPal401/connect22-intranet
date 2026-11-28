@@ -7,6 +7,7 @@ export interface IInboxPopoverProps {
   items: INotification[];
   unreadCount: number;
   isOpen: boolean;
+  utilityButtonClassName: string;
   onToggle: () => void;
   onClose: () => void;
   onMarkAllAsRead: () => void;
@@ -20,7 +21,15 @@ const notificationIcons: { [key: string]: string } = {
 };
 
 export default function InboxPopover(props: IInboxPopoverProps): React.ReactElement {
-  const { items, unreadCount, isOpen, onToggle, onClose, onMarkAllAsRead } = props;
+  const {
+    items,
+    unreadCount,
+    isOpen,
+    utilityButtonClassName,
+    onToggle,
+    onClose,
+    onMarkAllAsRead
+  } = props;
   const rootRef = React.useRef<HTMLDivElement>(null);
 
   React.useEffect(() => {
@@ -50,7 +59,7 @@ export default function InboxPopover(props: IInboxPopoverProps): React.ReactElem
   return (
     <div className={styles.root} ref={rootRef}>
       <button
-        className={styles.trigger}
+        className={`${styles.trigger} ${utilityButtonClassName}`}
         type="button"
         aria-label={unreadCount > 0 ? `Open inbox, ${unreadCount} unread` : 'Open inbox'}
         aria-haspopup="dialog"

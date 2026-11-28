@@ -6,12 +6,13 @@ import styles from './AppLauncherMenu.module.scss';
 export interface IAppLauncherMenuProps {
   links: IAppLauncherLink[];
   isOpen: boolean;
+  utilityButtonClassName: string;
   onToggle: () => void;
   onClose: () => void;
 }
 
 export default function AppLauncherMenu(props: IAppLauncherMenuProps): React.ReactElement {
-  const { links, isOpen, onToggle, onClose } = props;
+  const { links, isOpen, utilityButtonClassName, onToggle, onClose } = props;
   const rootRef = React.useRef<HTMLDivElement>(null);
 
   React.useEffect(() => {
@@ -41,7 +42,7 @@ export default function AppLauncherMenu(props: IAppLauncherMenuProps): React.Rea
   return (
     <div className={styles.root} ref={rootRef}>
       <button
-        className={styles.trigger}
+        className={`${styles.trigger} ${utilityButtonClassName}`}
         type="button"
         aria-label="Open app launcher"
         aria-haspopup="menu"

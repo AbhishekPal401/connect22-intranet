@@ -8,32 +8,9 @@
 }
 
 .trigger {
-  display: grid;
-  width: 34px;
-  height: 34px;
-  padding: 0;
-  place-items: center;
-  border: 1px solid tokens.$color-border;
-  border-radius: 50%;
-  background: tokens.$color-crisp-white;
-  cursor: pointer;
-  transition: background-color 120ms ease, border-color 120ms ease;
-
-  &:hover,
   &[aria-expanded='true'] {
     border-color: tokens.$color-brand-purple;
     background: #faf4fa;
-  }
-
-  &:focus-visible {
-    outline: 2px solid tokens.$color-brand-purple;
-    outline-offset: 2px;
-  }
-
-  img {
-    display: block;
-    width: 17px;
-    height: 17px;
   }
 }
 

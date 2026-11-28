@@ -58,6 +58,7 @@ export default function TopHeader(): React.ReactElement {
           <AppLauncherMenu
             links={navigation.appLauncherLinks}
             isOpen={activeOverlay === 'appLauncher'}
+            utilityButtonClassName={styles.utilityButton}
             onToggle={() => toggleOverlay('appLauncher')}
             onClose={closeAppLauncher}
           />
@@ -65,12 +66,13 @@ export default function TopHeader(): React.ReactElement {
             items={notifications}
             unreadCount={unreadCount}
             isOpen={activeOverlay === 'inbox'}
+            utilityButtonClassName={styles.utilityButton}
             onToggle={() => toggleOverlay('inbox')}
             onClose={closeInbox}
             onMarkAllAsRead={markAllAsRead}
           />
-          <button className={styles.iconButton} type="button" aria-label="Tasks">
-            <img src={assetMap.tasks} alt="" aria-hidden="true" />
+          <button className={styles.utilityButton} type="button" aria-label="Settings">
+            <img src={assetMap.settings} alt="" aria-hidden="true" />
           </button>
           <button className={styles.profileButton} type="button" aria-label="Open Abdul Moneim profile menu">
             <img className={styles.profileAvatar} src={assetMap.userAvatar} alt="" />
