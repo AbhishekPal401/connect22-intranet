@@ -4,7 +4,6 @@
   position: relative;
   isolation: isolate;
   min-width: 0;
-  aspect-ratio: 1.9 / 1;
   min-height: 220px;
   overflow: hidden;
   border-radius: 14px;
@@ -108,6 +107,7 @@
 }
 
 @media (max-width: 900px) {
+
   .root,
   .emptyState {
     aspect-ratio: 1.85 / 1;
@@ -115,6 +115,7 @@
 }
 
 @media (max-width: 560px) {
+
   .root,
   .emptyState {
     min-height: 190px;
