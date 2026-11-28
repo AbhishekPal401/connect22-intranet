@@ -101,7 +101,7 @@ export default function HeroCarousel(props: IHeroCarouselProps): React.ReactElem
 
     const timerId = window.setInterval(() => {
       changeSlide((activeIndexRef.current + 1) % slides.length);
-    }, 2000);
+    }, 4000);
 
     return () => {
       window.clearInterval(timerId);

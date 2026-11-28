@@ -1,11 +1,5 @@
 [
   {
-    "id": "womens-day-2022",
-    "title": "2022 Women's Day",
-    "imageUrl": "https://images.unsplash.com/photo-1589156280159-27698a70f29e?auto=format&fit=crop&w=1400&h=700&q=85",
-    "imageAlt": "A woman speaking during a company event"
-  },
-  {
     "id": "hassan-al-thawadi-quote",
     "title": "A message from Hassan Al-Thawadi",
     "imageAlt": "Portrait of Hassan Al-Thawadi",
@@ -19,6 +13,12 @@
       "name": "Hassan Al-Thawadi",
       "role": "Managing Director, SC"
     }
+  },
+  {
+    "id": "womens-day-2022",
+    "title": "2022 Women's Day",
+    "imageUrl": "https://images.unsplash.com/photo-1589156280159-27698a70f29e?auto=format&fit=crop&w=1400&h=700&q=85",
+    "imageAlt": "A woman speaking during a company event"
   },
   {
     "id": "employee-stories",
