@@ -4,6 +4,8 @@
   display: grid;
   width: 100%;
   min-width: 0;
+  container-name: connect22-home;
+  container-type: inline-size;
   gap: tokens.$spacing-6;
   padding: 22px 28px 32px;
   background: tokens.$color-light-slate-background;
@@ -36,6 +38,14 @@
 
 :global(.CanvasZone:has([data-connect22-home])) {
   padding: 0 !important;
+}
+
+@container connect22-home (max-width: 1024px) {
+  .upperDashboardGrid,
+  .lowerDashboardGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
 }
 
 @media (max-width: 900px) {

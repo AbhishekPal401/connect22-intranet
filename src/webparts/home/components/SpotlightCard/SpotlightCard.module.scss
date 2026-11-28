@@ -259,6 +259,49 @@
   }
 }
 
+@container connect22-home (max-width: 900px) {
+  .viewport {
+    min-height: 340px;
+  }
+
+  .card {
+    min-height: 340px;
+  }
+
+  .copy {
+    width: 55%;
+  }
+
+  .headline {
+    max-width: 260px;
+    font-size: 16px;
+  }
+
+  .portrait {
+    width: 55%;
+    height: 88%;
+  }
+}
+
+@container connect22-home (max-width: 480px) {
+  .viewport {
+    min-height: 310px;
+  }
+
+  .card {
+    min-height: 310px;
+  }
+
+  .copy {
+    width: 68%;
+  }
+
+  .portrait {
+    width: 64%;
+    height: 77%;
+  }
+}
+
 @keyframes spotlightSlideInFromRight {
   from {
     transform: translateX(100%);

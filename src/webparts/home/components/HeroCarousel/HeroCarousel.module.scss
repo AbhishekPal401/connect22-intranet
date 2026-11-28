@@ -255,6 +255,47 @@
   }
 }
 
+@container connect22-home (max-width: 900px) {
+  .root,
+  .emptyState {
+    aspect-ratio: 1.85 / 1;
+  }
+}
+
+@container connect22-home (max-width: 560px) {
+  .root,
+  .emptyState {
+    min-height: 190px;
+    aspect-ratio: 1.45 / 1;
+  }
+
+  .quoteRoot {
+    min-height: 280px;
+    aspect-ratio: auto;
+  }
+
+  .quoteCopy {
+    top: 47px;
+    left: 15px;
+    width: 60%;
+    gap: 9px;
+  }
+
+  .quoteParagraph {
+    font-size: 10px;
+  }
+
+  .quotePortrait {
+    width: 40%;
+    height: 75%;
+  }
+
+  .attribution {
+    bottom: 16px;
+    left: 15px;
+  }
+}
+
 @keyframes heroSlideEnterFromLeft {
   from {
     transform: translateX(-100%);

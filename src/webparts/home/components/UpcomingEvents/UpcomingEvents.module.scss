@@ -206,3 +206,19 @@
     font-size: 7px;
   }
 }
+
+@container connect22-home (max-width: 900px) {
+  .dayButton {
+    min-height: 52px;
+  }
+}
+
+@container connect22-home (max-width: 480px) {
+  .daySelector {
+    gap: 2px;
+  }
+
+  .weekday {
+    font-size: 7px;
+  }
+}
