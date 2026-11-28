@@ -1,0 +1,47 @@
+{
+  "month": "April, 2026",
+  "days": [
+    {
+      "weekday": "SUN",
+      "day": 11,
+      "selected": false
+    },
+    {
+      "weekday": "MON",
+      "day": 12,
+      "selected": false
+    },
+    {
+      "weekday": "TUE",
+      "day": 13,
+      "selected": false
+    },
+    {
+      "weekday": "WED",
+      "day": 14,
+      "selected": false
+    },
+    {
+      "weekday": "THU",
+      "day": 15,
+      "selected": true
+    },
+    {
+      "weekday": "FRI",
+      "day": 16,
+      "selected": false
+    }
+  ],
+  "events": [
+    {
+      "id": "sc-employee-recognition-q1",
+      "title": "SC Employee Recognition — Q1 Awards Ceremony",
+      "time": "9:00 AM - 8:00 AM"
+    },
+    {
+      "id": "qatar-sports-day",
+      "title": "Qatar Sports Day",
+      "time": "9:00 AM - 8:00 AM"
+    }
+  ]
+}

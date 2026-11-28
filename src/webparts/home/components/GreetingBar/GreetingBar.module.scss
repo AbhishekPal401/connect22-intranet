@@ -1,0 +1,208 @@
+@use '../../../../styles/tokens' as tokens;
+
+.root {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: tokens.$spacing-6;
+  color: tokens.$color-dark-charcoal;
+  font-family: tokens.$font-family-base;
+}
+
+.greeting {
+  display: grid;
+  flex: 1 1 0;
+  align-content: center;
+  gap: 2px;
+  min-width: 180px;
+}
+
+.welcome {
+  color: tokens.$color-muted-text;
+  font-size: tokens.$font-size-sm;
+  line-height: 1.25;
+}
+
+.userName {
+  margin: 0;
+  color: tokens.$color-dark-charcoal;
+  font-size: tokens.$font-size-lg;
+  font-weight: 700;
+  line-height: 1.25;
+
+  span {
+    display: inline-block;
+    font-size: 0.9em;
+  }
+}
+
+.widgetRow {
+  display: grid;
+  flex: 0 1 690px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.widgetCard {
+  display: flex;
+  min-width: 0;
+  min-height: 64px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px;
+  border: 1px solid #ECEEF1;
+  border-radius: tokens.$border-radius-card;
+  background: tokens.$color-crisp-white;
+  box-shadow: tokens.$shadow-card;
+}
+
+.attendanceCard {
+  display: grid;
+  align-content: center;
+  gap: 5px;
+}
+
+.attendanceHeading {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 5px;
+  color: tokens.$color-muted-text;
+  font-size: 10px;
+  line-height: 1.2;
+  white-space: nowrap;
+
+  img {
+    display: block;
+    width: 14px;
+    height: 14px;
+    flex: 0 0 auto;
+  }
+
+  strong {
+    color: #16834A;
+    font-weight: 700;
+  }
+}
+
+.progressTrack {
+  height: 7px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: repeating-linear-gradient(
+    115deg,
+    #E2E5E8 0,
+    #E2E5E8 2px,
+    #FFFFFF 2px,
+    #FFFFFF 4px
+  );
+}
+
+.progressValue {
+  display: block;
+  height: 100%;
+  min-width: 0;
+  border-radius: inherit;
+  background: #16834A;
+  transition: width 180ms ease;
+}
+
+.timeRemaining {
+  margin: 0;
+  color: tokens.$color-muted-text;
+  font-size: 9px;
+  line-height: 1.2;
+  white-space: nowrap;
+
+  strong {
+    color: tokens.$color-dark-charcoal;
+    font-weight: 600;
+  }
+}
+
+.weatherCard,
+.prayerCard {
+  min-height: 64px;
+}
+
+.weatherDetails,
+.prayerDetails {
+  display: grid;
+  min-width: 0;
+  align-content: center;
+  gap: 2px;
+}
+
+.widgetDate,
+.widgetDescription {
+  overflow: hidden;
+  color: tokens.$color-muted-text;
+  font-size: 9px;
+  line-height: 1.2;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.temperature,
+.currentTime {
+  color: tokens.$color-dark-charcoal;
+  font-size: tokens.$font-size-base;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.weatherIcon {
+  display: block;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 auto;
+  object-fit: contain;
+}
+
+.clockFace {
+  display: block;
+  width: 46px;
+  height: 46px;
+  flex: 0 0 auto;
+  object-fit: contain;
+}
+
+@media (max-width: 900px) {
+  .root {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: tokens.$spacing-4;
+  }
+
+  .greeting {
+    min-width: 0;
+  }
+
+  .widgetRow {
+    width: 100%;
+    flex: auto;
+  }
+}
+
+@media (max-width: 560px) {
+  .widgetRow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .prayerCard {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 360px) {
+  .widgetRow {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .prayerCard {
+    grid-column: auto;
+  }
+}

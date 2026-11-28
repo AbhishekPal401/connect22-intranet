@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "useGulp": false,
+    "plusBeta": false,
+    "isCreatingSolution": false,
+    "nodeVersion": "26.13.1",
+    "sdksVersions": {},
+    "version": "1.24.1",
+    "libraryName": "connect-22-intranet",
+    "libraryId": "f76dd6a7-c770-456d-a614-7eec624b1fd3",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "connect-22-intranet",
+    "solutionShortDescription": "connect-22-intranet description",
+    "skipFeatureDeployment": true,
+    "componentType": "extension",
+    "extensionType": "ApplicationCustomizer"
+  }
+}

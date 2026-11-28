@@ -1,0 +1,47 @@
+{
+  "title": "Inbox",
+  "items": [
+    {
+      "id": "leave-request-approved",
+      "title": "Leave Request Approved",
+      "message": "Your annual leave from 20–25 June 2026 has been approved by your line manager.",
+      "timestamp": "Today at 9:42 AM",
+      "actions": [],
+      "unread": true
+    },
+    {
+      "id": "planned-system-maintenance",
+      "title": "Planned system maintenance tonight",
+      "message": "ERP, EDRMS and VPN will be unavailable from 11:00 PM – 5:00 AM. Save your work before close of business.",
+      "timestamp": "Today at 9:42 AM",
+      "actions": [],
+      "unread": false
+    },
+    {
+      "id": "sc-employee-recognition-q1",
+      "title": "SC Employee Recognition — Q1 Awards Ceremony",
+      "message": "SC Employee Recognition — Q1 Awards Ceremony is tomorrow at 10:00 AM. Join in-person at the Main Auditorium or via Teams.",
+      "timestamp": "Today at 9:42 AM",
+      "actions": [
+        {
+          "label": "View Event",
+          "type": "navigate",
+          "href": "/sites/connect22/SitePages/events.aspx"
+        },
+        {
+          "label": "Add to Calendar",
+          "type": "calendar"
+        }
+      ],
+      "unread": false
+    },
+    {
+      "id": "birthdays-this-week",
+      "title": "Birthdays this week",
+      "message": "Sara Al-Ali and 2 others celebrate their birthdays this week. Send them a message!",
+      "timestamp": "Today at 9:42 AM",
+      "actions": [],
+      "unread": false
+    }
+  ]
+}

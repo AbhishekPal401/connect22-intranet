@@ -1,0 +1,45 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "connect-22-intranet-client-side-solution",
+    "id": "f76dd6a7-c770-456d-a614-7eec624b1fd3",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.24.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "connect-22-intranet description"
+      },
+      "longDescription": {
+        "default": "connect-22-intranet description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "CONNECT 22 Header",
+        "description": "Registers the CONNECT 22 application customizer for site-level and tenant-wide deployment.",
+        "id": "ce426e37-623e-47e1-8862-14d98809821c",
+        "version": "1.0.0.0",
+        "assets": {
+          "elementManifests": [
+            "elements.xml",
+            "ClientSideInstance.xml"
+          ]
+        }
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/connect-22-intranet.sppkg"
+  }
+}

@@ -1,0 +1,63 @@
+@use '../../../styles/tokens' as tokens;
+
+.home {
+  display: grid;
+  width: 100%;
+  min-width: 0;
+  gap: tokens.$spacing-6;
+  padding: 22px 28px 32px;
+  background: tokens.$color-light-slate-background;
+  color: tokens.$color-dark-charcoal;
+  font-family: tokens.$font-family-base;
+  box-sizing: border-box;
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+}
+
+.upperDashboardGrid {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr) minmax(0, 1fr);
+  align-items: stretch;
+  gap: 14px;
+}
+
+.lowerDashboardGrid {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: minmax(0, 2.85fr) minmax(0, 1fr);
+  align-items: stretch;
+  gap: 14px;
+}
+
+:global(.CanvasZone:has([data-connect22-home])) {
+  padding: 0 !important;
+}
+
+@media (max-width: 900px) {
+  .home {
+    gap: tokens.$spacing-5;
+    padding: 18px 20px 28px;
+  }
+
+  .upperDashboardGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .lowerDashboardGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+}
+
+@media (max-width: 560px) {
+  .home {
+    gap: tokens.$spacing-4;
+    padding: 15px 12px 24px;
+  }
+}

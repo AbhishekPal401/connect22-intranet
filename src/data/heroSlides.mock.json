@@ -1,0 +1,20 @@
+[
+  {
+    "id": "womens-day-2022",
+    "title": "2022 Women's Day",
+    "imageUrl": "https://images.unsplash.com/photo-1589156280159-27698a70f29e?auto=format&fit=crop&w=1400&h=700&q=85",
+    "imageAlt": "A woman speaking during a company event"
+  },
+  {
+    "id": "employee-stories",
+    "title": "The people behind our progress",
+    "imageUrl": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1400&h=700&q=85",
+    "imageAlt": "Colleagues working together around a table"
+  },
+  {
+    "id": "together-in-qatar",
+    "title": "Together, shaping what comes next",
+    "imageUrl": "https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=1400&h=700&q=85",
+    "imageAlt": "Colleagues sharing a meal and conversation"
+  }
+]

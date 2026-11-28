@@ -1,0 +1,256 @@
+@use '../../../styles/tokens' as tokens;
+
+.root {
+  position: relative;
+  display: flex;
+  align-items: center;
+  font-family: tokens.$font-family-base;
+}
+
+.trigger {
+  position: relative;
+  display: grid;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  place-items: center;
+  border: 1px solid tokens.$color-border;
+  border-radius: 50%;
+  background: tokens.$color-crisp-white;
+  cursor: pointer;
+  transition: background-color 120ms ease, border-color 120ms ease;
+
+  &:hover,
+  &[aria-expanded='true'] {
+    border-color: tokens.$color-brand-purple;
+    background: #faf4fa;
+  }
+
+  &:focus-visible {
+    outline: 2px solid tokens.$color-brand-purple;
+    outline-offset: 2px;
+  }
+
+  img {
+    display: block;
+    width: 17px;
+    height: 17px;
+  }
+}
+
+.unreadBadge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  display: grid;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  place-items: center;
+  border: 2px solid tokens.$color-crisp-white;
+  border-radius: 999px;
+  background: #1677FF;
+  color: tokens.$color-crisp-white;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.popover {
+  position: absolute;
+  z-index: 1100;
+  top: calc(100% + 10px);
+  right: 0;
+  width: 360px;
+  max-width: min(360px, calc(100vw - 24px));
+  max-height: min(660px, calc(100vh - 88px));
+  overflow: hidden;
+  border: 1px solid tokens.$color-border;
+  border-radius: tokens.$border-radius-panel;
+  background: tokens.$color-crisp-white;
+  box-shadow: tokens.$shadow-elevated;
+}
+
+.popoverHeader {
+  display: flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: space-between;
+  gap: tokens.$spacing-3;
+  padding: 0 tokens.$spacing-4;
+  border-bottom: 1px solid tokens.$color-border;
+}
+
+.heading {
+  margin: 0;
+  color: tokens.$color-dark-charcoal;
+  font-size: tokens.$font-size-base;
+  font-weight: 700;
+}
+
+.markReadButton {
+  padding: 4px 0;
+  border: 0;
+  background: transparent;
+  color: tokens.$color-brand-purple;
+  cursor: pointer;
+  font: inherit;
+  font-size: tokens.$font-size-xs;
+  white-space: nowrap;
+
+  &:hover:not(:disabled) {
+    text-decoration: underline;
+  }
+
+  &:focus-visible {
+    outline: 2px solid tokens.$color-brand-purple;
+    outline-offset: 2px;
+  }
+
+  &:disabled {
+    cursor: default;
+    opacity: 0.55;
+  }
+}
+
+.notificationList {
+  display: grid;
+  max-height: calc(min(660px, 100vh - 136px) - 48px);
+  gap: 5px;
+  padding: 6px;
+  overflow-y: auto;
+}
+
+.notificationCard {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr);
+  align-items: start;
+  gap: tokens.$spacing-2;
+  padding: 10px 9px;
+  border: 1px solid transparent;
+  border-radius: tokens.$border-radius-card;
+  background: tokens.$color-crisp-white;
+
+  &.unread {
+    border-color: #D8E6FA;
+    background: #F7FAFF;
+  }
+}
+
+.notificationIcon {
+  display: grid;
+  width: 22px;
+  height: 22px;
+  margin-top: 1px;
+  place-items: center;
+  border-radius: 50%;
+  background: #F0F1F3;
+
+  img {
+    display: block;
+    width: 12px;
+    height: 12px;
+    object-fit: contain;
+  }
+}
+
+.notificationContent {
+  min-width: 0;
+}
+
+.titleRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: tokens.$spacing-2;
+}
+
+.notificationTitle {
+  margin: 0;
+  color: tokens.$color-dark-charcoal;
+  font-size: tokens.$font-size-xs;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.unreadDot {
+  flex: 0 0 auto;
+  width: 7px;
+  height: 7px;
+  margin-top: 4px;
+  border-radius: 50%;
+  background: #1677FF;
+}
+
+.message {
+  margin: 4px 0 0;
+  color: tokens.$color-muted-text;
+  font-size: tokens.$font-size-xs;
+  line-height: 1.4;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 8px;
+}
+
+.primaryAction,
+.secondaryAction {
+  display: inline-flex;
+  min-height: 25px;
+  align-items: center;
+  justify-content: center;
+  padding: 3px 9px;
+  border: 1px solid tokens.$color-brand-purple;
+  border-radius: 6px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 10px;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.primaryAction {
+  background: tokens.$color-brand-purple;
+  color: tokens.$color-crisp-white;
+
+  &:hover,
+  &:focus-visible {
+    background: #641663;
+  }
+}
+
+.secondaryAction {
+  background: tokens.$color-crisp-white;
+  color: tokens.$color-brand-purple;
+
+  &:hover,
+  &:focus-visible {
+    background: #faf4fa;
+  }
+}
+
+.primaryAction:focus-visible,
+.secondaryAction:focus-visible {
+  outline: 2px solid tokens.$color-brand-purple;
+  outline-offset: 2px;
+}
+
+.timestamp {
+  display: block;
+  margin-top: 6px;
+  color: #8A8D93;
+  font-size: 10px;
+  line-height: 1.2;
+}
+
+@media (max-width: 480px) {
+  .popover {
+    width: min(360px, calc(100vw - 16px));
+    max-width: calc(100vw - 16px);
+    right: -48px;
+  }
+}

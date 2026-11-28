@@ -1,0 +1,27 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "home-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/home/HomeWebPart.js",
+          "manifest": "./src/webparts/home/HomeWebPart.manifest.json"
+        }
+      ]
+    },
+    "connect-22-header-application-customizer": {
+      "components": [
+        {
+          "entrypoint": "./lib/extensions/connect22Header/Connect22HeaderApplicationCustomizer.js",
+          "manifest": "./src/extensions/connect22Header/Connect22HeaderApplicationCustomizer.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "HomeWebPartStrings": "lib/webparts/home/loc/{locale}.js",
+    "Connect22HeaderApplicationCustomizerStrings": "lib/extensions/connect22Header/loc/{locale}.js"
+  }
+}

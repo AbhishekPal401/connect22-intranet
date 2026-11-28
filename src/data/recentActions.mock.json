@@ -1,0 +1,50 @@
+[
+  {
+    "id": "corporate-rates",
+    "title": "Corporate Rates",
+    "description": "Find out Corporate Offers",
+    "summary": "Explore exclusive offers and benefits available to Supreme Committee employees.",
+    "href": "/sites/connect22/SitePages/corporate-rates.aspx",
+    "icon": "tag"
+  },
+  {
+    "id": "quality-management-system",
+    "title": "Quality Management System",
+    "description": "ePP",
+    "summary": "Access quality policies, procedures, and resources through the ePP portal.",
+    "href": "/sites/connect22/SitePages/epp.aspx",
+    "icon": "globe"
+  },
+  {
+    "id": "raise-it-ticket",
+    "title": "Raise IT Ticket",
+    "description": "Require support & troubleshooting?",
+    "summary": "Get help with technology, access, or workplace equipment from the IT team.",
+    "href": "/sites/connect22/SitePages/it-self-service.aspx",
+    "icon": "computer"
+  },
+  {
+    "id": "leave-request",
+    "title": "Leave Request",
+    "description": "Apply for Leave",
+    "summary": "Submit a leave request and keep track of its approval status.",
+    "href": "/sites/connect22/SitePages/leave-request.aspx",
+    "icon": "calendar"
+  },
+  {
+    "id": "business-travel-request",
+    "title": "Business Travel Request",
+    "description": "Any business travel upcoming?",
+    "summary": "Request approval and support for your upcoming business travel.",
+    "href": "/sites/connect22/SitePages/business-travel.aspx",
+    "icon": "suitcase"
+  },
+  {
+    "id": "story-article",
+    "title": "Story Article",
+    "description": "Submit a Story",
+    "summary": "Share a story, update, or achievement with colleagues across the organization.",
+    "href": "/sites/connect22/SitePages/submit-story.aspx",
+    "icon": "pen"
+  }
+]

@@ -1,0 +1,71 @@
+{
+  "items": [
+    {
+      "label": "HOME",
+      "href": "/sites/connect22/SitePages/home.aspx"
+    },
+    {
+      "label": "NEWS",
+      "href": "/sites/connect22/SitePages/news.aspx"
+    },
+    {
+      "label": "DEPARTMENTS",
+      "href": "/sites/connect22/SitePages/departments.aspx"
+    },
+    {
+      "label": "DIRECTORY",
+      "href": "/sites/connect22/SitePages/directory.aspx"
+    },
+    {
+      "label": "WORKSPACES",
+      "href": "/sites/connect22/SitePages/workspaces.aspx"
+    }
+  ],
+  "cta": {
+    "label": "Open Employee Hub",
+    "href": "/sites/connect22/SitePages/employee-hub.aspx"
+  },
+  "userProfile": {
+    "name": "Abdul Moneim",
+    "role": "Product Designer",
+    "avatarUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=96&h=96&q=80"
+  },
+  "appLauncherLinks": [
+    {
+      "label": "About Me",
+      "href": "/sites/connect22/SitePages/about-me.aspx"
+    },
+    {
+      "label": "Enterprise Reporting",
+      "href": "/sites/connect22/SitePages/enterprise-reporting.aspx"
+    },
+    {
+      "label": "ePP",
+      "href": "/sites/connect22/SitePages/epp.aspx"
+    },
+    {
+      "label": "IT Self Service",
+      "href": "/sites/connect22/SitePages/it-self-service.aspx"
+    },
+    {
+      "label": "My Access Portal",
+      "href": "/sites/connect22/SitePages/my-access-portal.aspx"
+    },
+    {
+      "label": "Oracle ERP",
+      "href": "/sites/connect22/SitePages/oracle-erp.aspx"
+    },
+    {
+      "label": "Oracle ERP Help",
+      "href": "/sites/connect22/SitePages/oracle-erp-help.aspx"
+    },
+    {
+      "label": "Registration to VPN",
+      "href": "/sites/connect22/SitePages/vpn-registration.aspx"
+    },
+    {
+      "label": "SC eDRMS",
+      "href": "/sites/connect22/SitePages/sc-edrms.aspx"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
+    <CustomAction
+        Title="Connect22Header"
+        Location="ClientSideExtension.ApplicationCustomizer"
+        ClientSideComponentId="52d15f6f-af9c-43fd-b7d4-79a760726502"
+        ClientSideComponentProperties="{}"
+        Sequence="1000">
+    </CustomAction>
+</Elements>

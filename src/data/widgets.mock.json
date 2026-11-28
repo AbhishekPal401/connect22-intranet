@@ -1,0 +1,18 @@
+{
+  "attendance": {
+    "timeIn": "08:03 AM",
+    "timeRemaining": "5H 35M",
+    "progressPercentage": 45
+  },
+  "weather": {
+    "date": "04 August 2024",
+    "condition": "Partly Cloudy",
+    "temperature": "18°C"
+  },
+  "prayerClock": {
+    "prayerName": "Fajr",
+    "prayerTime": "5:03",
+    "location": "Doha",
+    "currentTime": "3:00 PM"
+  }
+}

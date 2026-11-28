@@ -1,0 +1,195 @@
+@use '../../../../styles/tokens' as tokens;
+
+.root {
+  display: flex;
+  min-width: 0;
+  min-height: 0;
+  flex-direction: column;
+  gap: 8px;
+  color: tokens.$color-dark-charcoal;
+  font-family: tokens.$font-family-base;
+}
+
+.sectionHeading {
+  margin: 0;
+  padding-left: 9px;
+  border-left: 3px solid tokens.$color-brand-purple;
+  color: #164D81;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 16px;
+  text-transform: uppercase;
+}
+
+.card {
+  min-width: 0;
+  flex: 1 1 auto;
+  padding: 8px;
+  border: 1px solid #ECEEF1;
+  border-radius: tokens.$border-radius-card;
+  background: tokens.$color-crisp-white;
+  box-shadow: tokens.$shadow-card;
+}
+
+.calendarLabel {
+  display: block;
+  margin-bottom: 5px;
+  color: tokens.$color-muted-text;
+  font-size: 9px;
+  line-height: 1.3;
+}
+
+.monthRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.month {
+  margin: 0;
+  color: tokens.$color-dark-charcoal;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.monthControls {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.previousMonth,
+.nextMonth {
+  display: grid;
+  width: 18px;
+  height: 18px;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 12px;
+  line-height: 1;
+}
+
+.previousMonth {
+  background: #F3F4F6;
+  color: #8A8D93;
+}
+
+.nextMonth {
+  background: tokens.$color-brand-purple;
+  color: tokens.$color-crisp-white;
+}
+
+.daySelector {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 3px;
+  margin-bottom: 8px;
+}
+
+.dayButton {
+  display: flex;
+  min-width: 0;
+  min-height: 42px;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  gap: 3px;
+  padding: 4px 1px;
+  border: 0;
+  border-radius: 7px;
+  background: #F8F9FA;
+  color: tokens.$color-dark-charcoal;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background-color 120ms ease, color 120ms ease;
+
+  &:hover:not(.selectedDay) {
+    background: #F1E7F1;
+  }
+
+  &:focus-visible {
+    outline: 2px solid tokens.$color-brand-purple;
+    outline-offset: 2px;
+  }
+}
+
+.selectedDay {
+  background: tokens.$color-brand-purple;
+  color: tokens.$color-crisp-white;
+}
+
+.weekday {
+  font-size: 8px;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.dayNumber {
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.eventList {
+  display: grid;
+  gap: 5px;
+}
+
+.eventCard {
+  min-width: 0;
+  padding: 8px;
+  border-radius: 9px;
+  background: #F8F9FA;
+}
+
+.eventTitle {
+  margin: 0;
+  color: tokens.$color-dark-charcoal;
+  font-size: 9px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.eventTime {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin: 5px 0 0;
+  color: tokens.$color-muted-text;
+  font-size: 9px;
+  line-height: 1.2;
+
+  img {
+    display: block;
+    width: 12px;
+    height: 12px;
+    flex: 0 0 auto;
+  }
+}
+
+@media (max-width: 900px) {
+  .card {
+    padding: 12px;
+  }
+
+  .dayButton {
+    min-height: 52px;
+  }
+
+  .eventCard {
+    padding: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .daySelector {
+    gap: 2px;
+  }
+
+  .weekday {
+    font-size: 7px;
+  }
+}
