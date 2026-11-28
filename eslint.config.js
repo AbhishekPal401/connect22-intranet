@@ -1,6 +1,9 @@
 const spfxProfile = require('@microsoft/eslint-config-spfx/lib/flat-profiles/default');
 
 module.exports = [
+  {
+    ignores: ['sharepoint/solution/debug/**']
+  },
   ...spfxProfile,
   {
     files: ['**/*.ts', '**/*.tsx'],
