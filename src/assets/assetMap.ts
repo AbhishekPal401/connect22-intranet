@@ -14,6 +14,7 @@ import instagramIcon from './insta.svg';
 import monitorIcon from './Monitor.svg';
 import notificationBell from './notification-bell.svg';
 import qatarPhoto from './qatariphoto.jpg';
+import qatarQuotePortrait from './qatariphoto.svg';
 import saleIcon from './Sale.svg';
 import search from './search.svg';
 import settings from './setting.svg';
@@ -45,6 +46,7 @@ export const assetMap = {
   monitorIcon,
   notificationBell,
   qatarPhoto,
+  qatarQuotePortrait,
   saleIcon,
   search,
   settings,

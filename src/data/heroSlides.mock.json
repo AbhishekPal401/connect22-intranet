@@ -6,6 +6,21 @@
     "imageAlt": "A woman speaking during a company event"
   },
   {
+    "id": "hassan-al-thawadi-quote",
+    "title": "A message from Hassan Al-Thawadi",
+    "imageAlt": "Portrait of Hassan Al-Thawadi",
+    "variant": "quote",
+    "quote": {
+      "paragraphs": [
+        "The World Cup gave us a rare opportunity to project a true image of our region and its people, with the pen in our own hands as we wrote that chapter of our history.",
+        "The question now is: how do we maintain that momentum? One of the most powerful ways is through content production, filmmaking and storytelling..."
+      ],
+      "honorific": "His Excellency",
+      "name": "Hassan Al-Thawadi",
+      "role": "Managing Director, SC"
+    }
+  },
+  {
     "id": "employee-stories",
     "title": "The people behind our progress",
     "imageUrl": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1400&h=700&q=85",

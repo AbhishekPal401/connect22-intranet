@@ -13,6 +13,33 @@
   font-family: tokens.$font-family-base;
 }
 
+.slide {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  isolation: isolate;
+  overflow: hidden;
+  background: #30261C;
+  color: tokens.$color-crisp-white;
+}
+
+.slideIncoming {
+  z-index: 1;
+  animation: heroSlideEnterFromLeft 650ms cubic-bezier(0.22, 0.61, 0.36, 1) both;
+  will-change: transform;
+}
+
+.slideOutgoing {
+  z-index: 0;
+  animation: heroSlideExitToRight 650ms cubic-bezier(0.22, 0.61, 0.36, 1) both;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.quoteRoot {
+  background: linear-gradient(125deg, #9994A8 0%, #B8B3C3 52%, #E4DFEA 100%);
+}
+
 .slideImage,
 .fallbackArtwork {
   position: absolute;
@@ -98,6 +125,85 @@
   text-shadow: 0 1px 5px rgba(0, 0, 0, 0.4);
 }
 
+.quoteMark {
+  position: absolute;
+  z-index: 1;
+  top: 13px;
+  left: 18px;
+  color: tokens.$color-crisp-white;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.quoteCopy {
+  position: absolute;
+  z-index: 1;
+  top: 50px;
+  left: 18px;
+  display: flex;
+  width: 62%;
+  max-width: 64%;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.quoteParagraph {
+  margin: 0;
+  color: tokens.$color-crisp-white;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-shadow: 0 1px 2px rgba(42, 38, 51, 0.14);
+}
+
+.quotePortrait {
+  position: absolute;
+  z-index: 0;
+  right: 0;
+  bottom: 0;
+  width: 42%;
+  height: 82%;
+  object-fit: contain;
+  object-position: right bottom;
+}
+
+.attribution {
+  position: absolute;
+  z-index: 1;
+  bottom: 18px;
+  left: 18px;
+  display: flex;
+  flex-direction: column;
+  color: #24232A;
+  line-height: 1.2;
+}
+
+.attributionAccent {
+  position: absolute;
+  bottom: calc(100% + 9px);
+  left: 7px;
+  width: 1px;
+  height: 25px;
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.honorific {
+  font-size: 8px;
+  font-weight: 400;
+}
+
+.attributionName {
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.attributionRole {
+  margin-top: 5px;
+  color: #55515D;
+  font-size: 8px;
+}
+
 .emptyState {
   min-width: 0;
   min-height: 220px;
@@ -120,5 +226,51 @@
   .emptyState {
     min-height: 190px;
     aspect-ratio: 1.45 / 1;
+  }
+
+  .quoteRoot {
+    min-height: 280px;
+    aspect-ratio: auto;
+  }
+
+  .quoteCopy {
+    top: 47px;
+    left: 15px;
+    width: 60%;
+    gap: 9px;
+  }
+
+  .quoteParagraph {
+    font-size: 10px;
+  }
+
+  .quotePortrait {
+    width: 40%;
+    height: 75%;
+  }
+
+  .attribution {
+    bottom: 16px;
+    left: 15px;
+  }
+}
+
+@keyframes heroSlideEnterFromLeft {
+  from {
+    transform: translateX(-100%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes heroSlideExitToRight {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(100%);
   }
 }

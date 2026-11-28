@@ -54,8 +54,17 @@ export interface IHomepageWidgets {
 export interface IHeroSlide {
   id: string;
   title: string;
-  imageUrl: string;
+  imageUrl?: string;
   imageAlt: string;
+  variant?: 'image' | 'quote';
+  quote?: IHeroQuote;
+}
+
+export interface IHeroQuote {
+  paragraphs: string[];
+  honorific?: string;
+  name: string;
+  role: string;
 }
 
 export interface ILatestUpdate {
