@@ -9,6 +9,15 @@
   font-family: tokens.$font-family-base;
 }
 
+.viewport {
+  position: relative;
+  min-width: 0;
+  min-height: 282px;
+  flex: 1 1 auto;
+  overflow: hidden;
+  border-radius: tokens.$border-radius-card;
+}
+
 .sectionHeading {
   margin: 0;
   padding-left: 9px;
@@ -21,12 +30,13 @@
 }
 
 .card {
-  position: relative;
+  position: absolute;
+  inset: 0;
   isolation: isolate;
   display: flex;
+  width: 100%;
   min-width: 0;
   min-height: 282px;
-  flex: 1 1 auto;
   flex-direction: column;
   overflow: hidden;
   padding: 17px 15px 13px;
@@ -42,6 +52,31 @@
     background: linear-gradient(180deg, transparent, rgba(20, 22, 26, 0.84));
     content: '';
     pointer-events: none;
+  }
+}
+
+.slideIncoming {
+  z-index: 1;
+  animation: spotlightSlideInFromRight 650ms cubic-bezier(0.22, 0.61, 0.36, 1) both;
+  will-change: transform;
+}
+
+.slideOutgoing {
+  z-index: 0;
+  animation: spotlightSlideOutToLeft 650ms cubic-bezier(0.22, 0.61, 0.36, 1) both;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.employeeCard {
+  background-color: #FCFBFF;
+  background-image:
+    radial-gradient(circle at 14% 20%, rgba(192, 132, 252, 0.1), transparent 28%),
+    radial-gradient(circle at 88% 78%, rgba(167, 139, 250, 0.1), transparent 30%);
+  color: tokens.$color-dark-charcoal;
+
+  &::after {
+    display: none;
   }
 }
 
@@ -113,6 +148,53 @@
   object-position: center top;
 }
 
+.employeeEyebrow {
+  position: relative;
+  z-index: 2;
+  width: 110px;
+  margin: 0;
+  color: #C026D3;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+
+.employeePortrait {
+  z-index: 0;
+  top: 50%;
+  right: auto;
+  bottom: auto;
+  left: 50%;
+  width: 100%;
+  height: 68%;
+  transform: translate(-50%, -50%);
+  object-fit: contain;
+  object-position: center;
+}
+
+.employeeCaption {
+  position: absolute;
+  z-index: 2;
+  right: 12px;
+  bottom: 11px;
+  left: 15px;
+  display: grid;
+  gap: 2px;
+  color: tokens.$color-dark-charcoal;
+  font-size: 9px;
+  line-height: 1.2;
+
+  strong {
+    font-weight: 700;
+  }
+
+  span {
+    color: tokens.$color-muted-text;
+    font-size: 8px;
+  }
+}
+
 .personCaption {
   position: absolute;
   z-index: 1;
@@ -135,6 +217,10 @@
 }
 
 @media (max-width: 900px) {
+  .viewport {
+    min-height: 340px;
+  }
+
   .card {
     min-height: 340px;
   }
@@ -155,6 +241,10 @@
 }
 
 @media (max-width: 480px) {
+  .viewport {
+    min-height: 310px;
+  }
+
   .card {
     min-height: 310px;
   }
@@ -166,5 +256,25 @@
   .portrait {
     width: 64%;
     height: 77%;
+  }
+}
+
+@keyframes spotlightSlideInFromRight {
+  from {
+    transform: translateX(100%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes spotlightSlideOutToLeft {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-100%);
   }
 }

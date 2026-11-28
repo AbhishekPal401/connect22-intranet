@@ -7,7 +7,7 @@ import type {
   IHeroSlide,
   ILatestUpdate,
   IRecentAction,
-  ISpotlight,
+  ISpotlightSlides,
   IStoryDraft,
   IUpcomingEvents
 } from '../../../models/IHomepageModels';
@@ -32,7 +32,7 @@ const heroSlides: IHeroSlide[] = heroSlidesData as IHeroSlide[];
 const latestUpdates: ILatestUpdate[] = latestUpdatesData as ILatestUpdate[];
 const upcomingEvents: IUpcomingEvents = upcomingEventsData as IUpcomingEvents;
 const recentActions: IRecentAction[] = recentActionsData as IRecentAction[];
-const spotlight: ISpotlight = spotlightData as ISpotlight;
+const spotlights: ISpotlightSlides = spotlightData as ISpotlightSlides;
 
 interface IHomeState {
   isSubmitStoryOpen: boolean;
@@ -72,7 +72,7 @@ export default class Home extends React.Component<IHomeProps, IHomeState> {
           </div>
           <div className={styles.lowerDashboardGrid}>
             <RecentActions actions={recentActions} onSubmitStory={this._openStoryModal} />
-            <SpotlightCard spotlight={spotlight} />
+            <SpotlightCard slides={spotlights} />
           </div>
         </main>
         <SubmitStoryModal

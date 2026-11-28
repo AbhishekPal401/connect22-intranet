@@ -99,17 +99,31 @@ export interface IStoryDraft {
   description: string;
 }
 
-export interface ISpotlight {
+interface ISpotlightBase {
+  id: string;
+  personName: string;
+  personRole: string;
+  imageAsset: 'qatarPhoto' | 'employeeOfMonthPortrait';
+  imageAlt: string;
+}
+
+export interface ISpotlightChat extends ISpotlightBase {
+  type: 'todayChat';
   eyebrow: string;
   subtitle: string;
   headline: string;
   ctaLabel: string;
   href: string;
-  personName: string;
-  personRole: string;
-  imageUrl: string;
-  imageAlt: string;
 }
+
+export interface ISpotlightEmployeeOfMonth extends ISpotlightBase {
+  type: 'employeeOfMonth';
+  eyebrow: string;
+  department: string;
+}
+
+export type ISpotlight = ISpotlightChat | ISpotlightEmployeeOfMonth;
+export type ISpotlightSlides = [ISpotlight, ISpotlight];
 
 export type INotificationActionType = 'navigate' | 'calendar';
 

@@ -20,22 +20,26 @@ export default function LatestUpdates(props: ILatestUpdatesProps): React.ReactEl
     <section className={styles.root} aria-labelledby="latest-updates-heading">
       <h2 className={styles.sectionHeading} id="latest-updates-heading">Latest Updates</h2>
       <div className={styles.card}>
-        <p className={styles.subtitle}>News, Information &amp; Announcements</p>
-        <div className={styles.updateList}>
-          {updates.map(update => (
-            <article className={styles.updateItem} key={update.id}>
-              <img
-                className={styles.thumbnail}
-                src={updateImages[update.id] || assetMap.workFromOfficePhoto}
-                alt={update.imageAlt}
-              />
-              <div className={styles.updateCopy}>
-                <h3 className={styles.title} title={update.title}>{update.title}</h3>
-                <p className={styles.excerpt}>{update.excerpt}</p>
-                <time className={styles.date}>{update.date}</time>
-              </div>
-            </article>
-          ))}
+        <div className={styles.cardHeader}>
+          <p className={styles.subtitle}>News, Information &amp; Announcements</p>
+        </div>
+        <div className={styles.contentWrapper}>
+          <div className={styles.updateList}>
+            {updates.map(update => (
+              <article className={styles.updateItem} key={update.id}>
+                <img
+                  className={styles.thumbnail}
+                  src={updateImages[update.id] || assetMap.workFromOfficePhoto}
+                  alt={update.imageAlt}
+                />
+                <div className={styles.updateCopy}>
+                  <h3 className={styles.title} title={update.title}>{update.title}</h3>
+                  <p className={styles.excerpt}>{update.excerpt}</p>
+                  <time className={styles.date}>{update.date}</time>
+                </div>
+              </article>
+            ))}
+          </div>
         </div>
       </div>
     </section>

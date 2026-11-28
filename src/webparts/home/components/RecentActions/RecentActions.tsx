@@ -60,11 +60,13 @@ function ActionContents(props: { action: IRecentAction }): React.ReactElement {
   return (
     <>
       <span className={styles.category}>{action.title}</span>
-      <span className={iconClassName}>
-        <ActionIcon action={action} />
+      <span className={styles.actionContent}>
+        <span className={iconClassName}>
+          <ActionIcon action={action} />
+        </span>
+        <span className={styles.actionTitle}>{action.description}</span>
+        <span className={styles.summary}>{action.summary}</span>
       </span>
-      <span className={styles.actionTitle}>{action.description}</span>
-      <span className={styles.summary}>{action.summary}</span>
     </>
   );
 }

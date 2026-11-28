@@ -12,31 +12,42 @@
 
 .sectionHeading {
   margin: 0;
-  padding-left: 9px;
-  border-left: 3px solid tokens.$color-brand-purple;
+  padding-left: 7px;
+  border-left: 2px solid #7A1C79;
   color: #164D81;
   font-size: 12px;
   font-weight: 700;
-  line-height: 16px;
+  line-height: 14px;
   text-transform: uppercase;
 }
 
 .card {
   min-width: 0;
   flex: 1 1 auto;
-  padding: 8px;
+  padding: 0;
   overflow: hidden;
   border: 1px solid #ECEEF1;
   border-radius: tokens.$border-radius-card;
-  background: tokens.$color-crisp-white;
+  background: #F3F4F6;
   box-shadow: tokens.$shadow-card;
 }
 
+.cardHeader {
+  padding: 8px 10px;
+  background: #F3F4F6;
+}
+
+.contentWrapper {
+  padding: 8px;
+  background: tokens.$color-crisp-white;
+  border-radius: 12px 12px 0 0;
+}
+
 .subtitle {
-  margin: 0 0 6px;
+  margin: 0;
   color: tokens.$color-muted-text;
-  font-size: 9px;
-  font-weight: 500;
+  font-size: 10px;
+  font-weight: 600;
   line-height: 1.3;
 }
 
@@ -48,18 +59,18 @@
 .updateItem {
   display: grid;
   min-width: 0;
-  grid-template-columns: 60px minmax(0, 1fr);
+  grid-template-columns: 72px minmax(0, 1fr);
   gap: 8px;
   padding: 5px;
-  border-radius: 9px;
+  border-radius: 8px;
   background: #FAFAFB;
 }
 
 .thumbnail {
   display: block;
-  width: 60px;
-  height: 48px;
-  border-radius: 6px;
+  width: 72px;
+  height: 54px;
+  border-radius: 8px;
   background: #E8EAF0;
   object-fit: cover;
 }
@@ -98,29 +109,6 @@
 
 .date {
   color: #8A8D93;
-  font-size: 8px;
+  font-size: 9px;
   line-height: 1.2;
-}
-
-@media (max-width: 900px) {
-  .updateItem {
-    grid-template-columns: 72px minmax(0, 1fr);
-    gap: 10px;
-  }
-
-  .thumbnail {
-    width: 72px;
-    height: 54px;
-  }
-}
-
-@media (max-width: 480px) {
-  .updateItem {
-    grid-template-columns: 62px minmax(0, 1fr);
-  }
-
-  .thumbnail {
-    width: 62px;
-    height: 52px;
-  }
 }

@@ -1,11 +1,25 @@
-{
-  "eyebrow": "TODAY'S CHAT",
-  "subtitle": "the future frame",
-  "headline": "Get advice. Make choices. Become wiser.",
-  "ctaLabel": "Click to Read more >",
-  "href": "/sites/connect22/SitePages/todays-chat.aspx",
-  "personName": "Gianni Infantino",
-  "personRole": "President, FIFA",
-  "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&h=900&q=85",
-  "imageAlt": "Portrait of Gianni Infantino"
-}
+[
+  {
+    "id": "todays-chat",
+    "type": "todayChat",
+    "eyebrow": "TODAY'S CHAT",
+    "subtitle": "the future frame",
+    "headline": "Get advice. Make choices. Become wiser.",
+    "ctaLabel": "Click to Read more >",
+    "href": "/sites/connect22/SitePages/todays-chat.aspx",
+    "personName": "Gianni Infantino",
+    "personRole": "President, FIFA",
+    "imageAsset": "qatarPhoto",
+    "imageAlt": "Portrait of Gianni Infantino"
+  },
+  {
+    "id": "employee-of-the-month",
+    "type": "employeeOfMonth",
+    "eyebrow": "EMPLOYEE OF THE MONTH",
+    "personName": "Abdul Moneim",
+    "personRole": "Product Designer",
+    "department": "Information Technology Department",
+    "imageAsset": "employeeOfMonthPortrait",
+    "imageAlt": "Abdul Moneim, Employee of the Month"
+  }
+]

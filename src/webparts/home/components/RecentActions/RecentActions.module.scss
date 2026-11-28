@@ -24,20 +24,19 @@
   display: grid;
   min-width: 0;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 10px;
+  gap: 0px;
 }
 
 .actionCard {
-  display: grid;
+  display: flex;
   min-width: 0;
   min-height: 132px;
-  grid-template-rows: auto 44px auto 1fr;
-  justify-items: start;
-  gap: 6px;
-  padding: 9px 11px 10px;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
   border: 1px solid #E8EAEE;
   border-radius: tokens.$border-radius-card;
-  background: tokens.$color-crisp-white;
+  background: #F3F4F6;
   box-shadow: tokens.$shadow-card;
   color: inherit;
   cursor: pointer;
@@ -61,11 +60,26 @@
   display: block;
   width: 100%;
   overflow: hidden;
+  padding: 8px 11px;
+  background: #F3F4F6;
   color: tokens.$color-muted-text;
   font-size: 9px;
   line-height: 1.2;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+.actionContent {
+  display: grid;
+  min-width: 0;
+  flex: 1 1 auto;
+  grid-template-rows: 44px auto 1fr;
+  justify-items: start;
+  gap: 6px;
+  padding: 9px 11px 10px;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px 12px 0 0;
+  background: tokens.$color-crisp-white;
 }
 
 .iconBadge {
@@ -155,7 +169,6 @@
 @media (max-width: 900px) {
   .actionCard {
     min-height: 142px;
-    padding: 11px 12px;
   }
 }
 
@@ -167,7 +180,6 @@
 
   .actionCard {
     min-height: 138px;
-    padding: 9px;
   }
 }
 
