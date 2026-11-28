@@ -42,7 +42,7 @@ function SpotlightSlide(props: ISpotlightSlideProps): React.ReactElement {
       <img
         className={`${styles.portrait} ${isEmployeeSlide ? styles.employeePortrait : ''}`}
         src={slide.imageAsset === 'qatarPhoto'
-          ? assetMap.qatarPhoto
+          ? assetMap.gianniInfantinoPhoto
           : assetMap.employeeOfMonthPortrait}
         alt={slide.imageAlt}
       />

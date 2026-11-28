@@ -25,6 +25,7 @@ import userAvatar from './avatar.svg';
 import weatherIcon from './Weather 3D Icons.svg';
 import workFromOfficePhoto from './WFO.jpg';
 import xIcon from './x.svg';
+import gianniInfantinoPhoto from './gianni.png';
 
 const heroSlideImages: Partial<Record<string, string>> = {};
 
@@ -56,5 +57,6 @@ export const assetMap = {
   userAvatar,
   weatherIcon,
   workFromOfficePhoto,
-  xIcon
+  xIcon,
+  gianniInfantinoPhoto
 };
