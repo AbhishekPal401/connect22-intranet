@@ -4,7 +4,7 @@
   display: flex;
   min-width: 0;
   flex-direction: column;
-  gap: 8px;
+  gap: 10px;
   color: tokens.$color-dark-charcoal;
   font-family: tokens.$font-family-base;
 }
@@ -12,7 +12,7 @@
 .sectionHeading {
   margin: 0;
   padding-left: 9px;
-  border-left: 3px solid tokens.$color-brand-purple;
+  border-left: 2px solid #164D81;
   color: #164D81;
   font-size: 12px;
   font-weight: 700;
@@ -22,7 +22,7 @@
 
 .actionGrid {
   display: grid;
-  width: calc(100% - 30px);
+  // width: calc(100% - 12px);
   min-width: 0;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 8px;
