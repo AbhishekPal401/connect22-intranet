@@ -166,7 +166,52 @@
   width: 46px;
   height: 46px;
   flex: 0 0 auto;
-  object-fit: contain;
+  overflow: visible;
+}
+
+.clockDial {
+  fill: #FFFFFF;
+  stroke: #E5E7EB;
+  stroke-width: 1;
+}
+
+.clockTick {
+  stroke: #6B7280;
+  stroke-linecap: round;
+  stroke-width: 0.8;
+}
+
+.hourHand,
+.minuteHand,
+.secondHand {
+  fill: none;
+  stroke-linecap: round;
+  transition: transform 900ms linear;
+}
+
+.hourHand {
+  stroke: #383B42;
+  stroke-width: 2;
+}
+
+.minuteHand {
+  stroke: #383B42;
+  stroke-width: 1.4;
+}
+
+.secondHand {
+  stroke: #7A1C79;
+  stroke-width: 0.7;
+}
+
+.clockCenter {
+  fill: #7A1C79;
+}
+
+.prayerError {
+  color: #B42318;
+  font-size: 8px;
+  line-height: 1.1;
 }
 
 @media (max-width: 900px) {

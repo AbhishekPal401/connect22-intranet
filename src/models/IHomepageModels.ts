@@ -39,10 +39,11 @@ export interface IWeatherWidget {
 }
 
 export interface IPrayerClockWidget {
-  prayerName: string;
-  prayerTime: string;
   location: string;
-  currentTime: string;
+  city: string;
+  country: string;
+  timeZone: string;
+  calculationMethod: number;
 }
 
 export interface IHomepageWidgets {

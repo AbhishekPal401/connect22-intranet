@@ -10,9 +10,10 @@
     "temperature": "18°C"
   },
   "prayerClock": {
-    "prayerName": "Fajr",
-    "prayerTime": "5:03",
     "location": "Doha",
-    "currentTime": "3:00 PM"
+    "city": "Doha",
+    "country": "Qatar",
+    "timeZone": "Asia/Qatar",
+    "calculationMethod": 10
   }
 }

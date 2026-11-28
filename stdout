@@ -1,257 +1,235 @@
 .root {
-  position: relative;
-  isolation: isolate;
+  display: flex;
   min-width: 0;
-  min-height: 220px;
-  overflow: hidden;
-  border-radius: 14px;
-  background: #30261C;
-  box-shadow: 0 2px 8px rgba(56, 59, 66, 0.08);
-  color: #FFFFFF;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  color: #383B42;
   font-family: "Segoe UI", Arial, sans-serif;
 }
 
-.slide {
-  position: absolute;
-  z-index: 0;
-  inset: 0;
-  isolation: isolate;
-  overflow: hidden;
-  background: #30261C;
-  color: #FFFFFF;
+.greeting {
+  display: grid;
+  flex: 1 1 0;
+  align-content: center;
+  gap: 2px;
+  min-width: 180px;
 }
 
-.slideIncoming {
-  z-index: 1;
-  animation: heroSlideEnterFromLeft 650ms cubic-bezier(0.22, 0.61, 0.36, 1) both;
-  will-change: transform;
+.welcome {
+  color: #6B7280;
+  font-size: 0.875rem;
+  line-height: 1.25;
 }
 
-.slideOutgoing {
-  z-index: 0;
-  animation: heroSlideExitToRight 650ms cubic-bezier(0.22, 0.61, 0.36, 1) both;
-  pointer-events: none;
-  will-change: transform;
-}
-
-.quoteRoot {
-  background: linear-gradient(125deg, #9994A8 0%, #B8B3C3 52%, #E4DFEA 100%);
-}
-
-.slideImage,
-.fallbackArtwork {
-  position: absolute;
-  z-index: -2;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.fallbackArtwork {
-  background: radial-gradient(ellipse at 76% 32%, rgba(238, 197, 119, 0.76) 0, rgba(184, 135, 66, 0.44) 19%, transparent 43%), radial-gradient(ellipse at 31% 83%, rgba(117, 74, 39, 0.68) 0, transparent 47%), linear-gradient(118deg, #201A17 4%, #73532F 49%, #28211A 100%);
-}
-.fallbackArtwork::after {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(105deg, rgba(12, 12, 12, 0.17), transparent 46%, rgba(10, 10, 10, 0.12));
-  content: "";
-}
-
-.brandMark {
-  position: absolute;
-  top: 13px;
-  left: 14px;
-  width: 43px;
-  height: auto;
-  filter: brightness(0) invert(1);
-}
-
-.pagination {
-  position: absolute;
-  z-index: 2;
-  top: 13px;
-  right: 14px;
-  display: flex;
-  align-items: center;
-  gap: 4px;
-}
-
-.paginationDot {
-  width: 7px;
-  height: 7px;
-  padding: 0;
-  border: 0;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.68);
-  cursor: pointer;
-  transition: width 140ms ease, background-color 140ms ease;
-}
-.paginationDot:focus-visible {
-  outline: 2px solid #FFFFFF;
-  outline-offset: 3px;
-}
-
-.activeDot {
-  width: 19px;
-  background: #7A1C79;
-}
-
-.scrim {
-  position: absolute;
-  z-index: -1;
-  inset: 48% 0 0;
-  background: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.73) 100%);
-  pointer-events: none;
-}
-
-.title {
-  position: absolute;
-  right: 18px;
-  bottom: 14px;
-  left: 18px;
+.userName {
   margin: 0;
-  color: #FFFFFF;
+  color: #383B42;
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.userName span {
+  display: inline-block;
+  font-size: 0.9em;
+}
+
+.widgetRow {
+  display: grid;
+  flex: 0 1 600px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.widgetCard {
+  display: flex;
+  min-width: 0;
+  min-height: 64px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px;
+  border: 1px solid #ECEEF1;
+  border-radius: 12px;
+  background: #FFFFFF;
+  box-shadow: 0 2px 8px rgba(56, 59, 66, 0.08);
+}
+
+.attendanceCard {
+  display: grid;
+  align-content: center;
+  gap: 5px;
+}
+
+.attendanceHeading {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 5px;
+  color: #6B7280;
+  font-size: 10px;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.attendanceHeading img {
+  display: block;
+  width: 14px;
+  height: 14px;
+  flex: 0 0 auto;
+}
+.attendanceHeading strong {
+  color: #16834A;
+  font-weight: 700;
+}
+
+.progressTrack {
+  height: 7px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: repeating-linear-gradient(115deg, #E2E5E8 0, #E2E5E8 2px, #FFFFFF 2px, #FFFFFF 4px);
+}
+
+.progressValue {
+  display: block;
+  height: 100%;
+  min-width: 0;
+  border-radius: inherit;
+  background: #16834A;
+  transition: width 180ms ease;
+}
+
+.timeRemaining {
+  margin: 0;
+  color: #6B7280;
+  font-size: 9px;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.timeRemaining strong {
+  color: #383B42;
+  font-weight: 600;
+}
+
+.weatherCard,
+.prayerCard {
+  min-height: 64px;
+}
+
+.weatherDetails,
+.prayerDetails {
+  display: grid;
+  min-width: 0;
+  align-content: center;
+  gap: 2px;
+}
+
+.widgetDate,
+.widgetDescription {
+  overflow: hidden;
+  color: #6B7280;
+  font-size: 9px;
+  line-height: 1.2;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.temperature,
+.currentTime {
+  color: #383B42;
   font-size: 1rem;
   font-weight: 700;
-  line-height: 1.3;
-  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.4);
-}
-
-.quoteMark {
-  position: absolute;
-  z-index: 1;
-  top: 13px;
-  left: 18px;
-  color: #FFFFFF;
-  font-size: 36px;
-  font-weight: 700;
-  line-height: 1;
-}
-
-.quoteCopy {
-  position: absolute;
-  z-index: 1;
-  top: 50px;
-  left: 18px;
-  display: flex;
-  width: 62%;
-  max-width: 64%;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.quoteParagraph {
-  margin: 0;
-  color: #FFFFFF;
-  font-size: 11px;
-  font-weight: 600;
   line-height: 1.2;
-  text-shadow: 0 1px 2px rgba(42, 38, 51, 0.14);
+  white-space: nowrap;
 }
 
-.quotePortrait {
-  position: absolute;
-  z-index: 0;
-  right: 0;
-  bottom: 0;
-  width: 42%;
-  height: 82%;
+.weatherIcon {
+  display: block;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 auto;
   object-fit: contain;
-  object-position: right bottom;
 }
 
-.attribution {
-  position: absolute;
-  z-index: 1;
-  bottom: 18px;
-  left: 18px;
-  display: flex;
-  flex-direction: column;
-  color: #24232A;
-  line-height: 1.2;
+.clockFace {
+  display: block;
+  width: 46px;
+  height: 46px;
+  flex: 0 0 auto;
+  overflow: visible;
 }
 
-.attributionAccent {
-  position: absolute;
-  bottom: calc(100% + 9px);
-  left: 7px;
-  width: 1px;
-  height: 25px;
-  background: rgba(255, 255, 255, 0.72);
+.clockDial {
+  fill: #FFFFFF;
+  stroke: #E5E7EB;
+  stroke-width: 1;
 }
 
-.honorific {
+.clockTick {
+  stroke: #6B7280;
+  stroke-linecap: round;
+  stroke-width: 0.8;
+}
+
+.hourHand,
+.minuteHand,
+.secondHand {
+  fill: none;
+  stroke-linecap: round;
+  transition: transform 900ms linear;
+}
+
+.hourHand {
+  stroke: #383B42;
+  stroke-width: 2;
+}
+
+.minuteHand {
+  stroke: #383B42;
+  stroke-width: 1.4;
+}
+
+.secondHand {
+  stroke: #7A1C79;
+  stroke-width: 0.7;
+}
+
+.clockCenter {
+  fill: #7A1C79;
+}
+
+.prayerError {
+  color: #B42318;
   font-size: 8px;
-  font-weight: 400;
-}
-
-.attributionName {
-  font-size: 9px;
-  font-weight: 700;
-}
-
-.attributionRole {
-  margin-top: 5px;
-  color: #55515D;
-  font-size: 8px;
-}
-
-.emptyState {
-  min-width: 0;
-  min-height: 220px;
-  aspect-ratio: 1.9/1;
-  border-radius: 14px;
-  background: linear-gradient(125deg, #30261C, #977747 54%, #30261C);
+  line-height: 1.1;
 }
 
 @media (max-width: 900px) {
-  .root,
-  .emptyState {
-    aspect-ratio: 1.85/1;
+  .root {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .greeting {
+    min-width: 0;
+  }
+  .widgetRow {
+    width: 100%;
+    flex: auto;
   }
 }
 @media (max-width: 560px) {
-  .root,
-  .emptyState {
-    min-height: 190px;
-    aspect-ratio: 1.45/1;
+  .widgetRow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .quoteRoot {
-    min-height: 280px;
-    aspect-ratio: auto;
-  }
-  .quoteCopy {
-    top: 47px;
-    left: 15px;
-    width: 60%;
-    gap: 9px;
-  }
-  .quoteParagraph {
-    font-size: 10px;
-  }
-  .quotePortrait {
-    width: 40%;
-    height: 75%;
-  }
-  .attribution {
-    bottom: 16px;
-    left: 15px;
+  .prayerCard {
+    grid-column: 1/-1;
   }
 }
-@keyframes heroSlideEnterFromLeft {
-  from {
-    transform: translateX(-100%);
+@media (max-width: 360px) {
+  .widgetRow {
+    grid-template-columns: minmax(0, 1fr);
   }
-  to {
-    transform: translateX(0);
-  }
-}
-@keyframes heroSlideExitToRight {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(100%);
+  .prayerCard {
+    grid-column: auto;
   }
 }
